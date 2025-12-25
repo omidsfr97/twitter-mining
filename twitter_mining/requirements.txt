@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+wordcloud
+nltk
+pytest
+python-dotenv>=1.0.0
+tweepy>=4.0.0
+requests>=2.0.0
+networkx
+flake8
+black
+tqdm>=4.0.0
